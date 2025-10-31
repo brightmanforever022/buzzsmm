@@ -1,0 +1,50 @@
+.card .card-body{
+    padding: 0px;
+}
+/*div#kt_app_content_container{*/
+/*    padding: 0px !important;*/
+/*}*/
+.btn-sky {
+    border: 1px solid #cfcfcfab !important;
+}
+[data-bs-theme=dark] .btn-sky {
+    border-color: #383838 !important;
+    background: #141418 !important;
+}
+.table.gy-7 th, .table.gy-7 td {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    text-align: left;
+}
+.btn-default {
+    border: 1px solid #cfcfcfab !important;
+    padding: 5px 10px !important;
+}
+.btn-submit {
+    padding: 5px 10px !important;
+    margin-left: 10px;
+}
+select.type, select#order_status, .select2-results {
+    background: transparent;
+    border-color: #cfcfcf;
+    padding: 5px;
+    border-radius: 5px;
+}
+[data-bs-theme=dark] li.select2-results__option {
+    background: #1e1e2d;
+}
+[data-bs-theme=dark] select.type{
+    background: #1e1e2d;
+}
+[data-bs-theme=dark] li.active .btn {
+    background: #323248 !important;
+    border: none !important;
+}
+@media (max-width: 769px) {
+    .btn-submit{
+        margin-left: 0px;
+    }
+    .mobile-padding {
+        padding: 0px 10px;
+    }
+}

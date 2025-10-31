@@ -1,0 +1,38 @@
+.dark-mode .user-rates__card {
+	 border-color: rgba(103, 107, 118, 0.5);
+}
+ .dark-mode .user-rates__card .card__header {
+	 border-color: rgba(103, 107, 118, 0.5);
+}
+ .dark-mode .user-rates__card .card__body .rates-container .table-category:first-child .table-rate__item {
+	 border-top: none;
+}
+ .dark-mode .user-rates__card .card__body .rates-container .table-rate:last-child td {
+	 border-bottom: 1px solid #ddd;
+}
+ .dark-mode .user-rates__card .card__body .rates-container .table-rate__item {
+	 border-top: 1px solid #3f4149;
+}
+ .dark-mode .user-rates__card .card__body .rates-container .table-rate__item tbody tr td .item__selected-info .item__id {
+	 box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+	 border: 1px solid rgba(103, 107, 118, 0.5);
+	 background-color: #141418;
+}
+ .dark-mode .user-rates__card .card__footer {
+	 border-color: rgba(103, 107, 118, 0.5);
+}
+ .dark-mode .user-rates__table {
+	 border-bottom: 1px solid rgba(103, 107, 118, 0.5) !important;
+}
+ .dark-mode .user-rates__table thead tr th {
+	 border-bottom: 1px solid rgba(103, 107, 118, 0.5) !important;
+}
+ .dark-mode .user-rates .item__selected-info .item__id {
+	 box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+	 border: 1px solid rgba(103, 107, 118, 0.5);
+	 background-color: #141418;
+}
+ .dark-mode .user-rates__title {
+	 color: #dfe0e1;
+}
+ 

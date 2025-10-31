@@ -1,0 +1,217 @@
+.user-rates__title {
+	 font-size: 18px;
+	 font-weight: 700;
+	 color: #333;
+}
+ .user-rates__card {
+	 margin-top: 16px;
+	 border: 1px solid #e5e5e5;
+	 border-radius: 4px;
+}
+ .user-rates__card .card__header {
+	 padding: 16px;
+	 border-bottom: 1px solid #e5e5e5;
+}
+ .user-rates__card .card__header .nav {
+	 padding-bottom: 0 !important;
+}
+ .user-rates__card .card__body {
+	 min-height: 674px;
+	 max-height: 674px;
+	 position: relative;
+	 overflow: auto;
+}
+ .user-rates__card .card__body .modal-loader-small {
+	 border-radius: 0px;
+}
+ .user-rates__card .card__body .body__empty {
+	 color: #999;
+	 text-align: center;
+	 position: absolute;
+	 left: 50%;
+	 top: 50%;
+	 transform: translate(-50%, -50%);
+}
+ .user-rates__card .card__body .table-responsive {
+	 margin-bottom: 0;
+}
+ .user-rates__card .card__body .rates-container, .user-rates__card .card__body .body__head {
+	 min-width: 1138px;
+}
+ .user-rates__card .card__body .rates-container .table-category:first-child .table-rate__item {
+	 border-top: none;
+}
+ .user-rates__card .card__body .rates-container .table-rate:last-child td {
+	 border-bottom: 1px solid #ddd;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item {
+	 border: none;
+	 border-top: 1px solid #ddd;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td {
+	 vertical-align: middle;
+	 border-top: none;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td .rate-danger {
+	 color: #d43f3a;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td .rates-provider-value {
+	 color: #999;
+	 font-size: 12px;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td:first-child {
+	 padding-left: 14px;
+	 width: 4%;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td:last-child {
+	 padding-right: 12px;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td .item__selected-info {
+	 position: relative;
+	 padding-right: 50px;
+	 padding-left: 45px;
+	 border-radius: 4px;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td .item__selected-info .item__id {
+	 position: absolute;
+	 left: 0;
+	 top: 50%;
+	 transform: translateY(-50%);
+	 border: 1px solid #ddd;
+	 background: 0 0;
+	 min-width: 30px;
+	 display: inline-block;
+	 padding: 0.2em 0.6em 0.3em;
+	 font-size: 75%;
+	 font-weight: 700;
+	 line-height: 1;
+	 text-align: center;
+	 white-space: nowrap;
+	 vertical-align: 1px;
+	 border-radius: 0.25em;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td .item__selected-info .item__old-rate {
+	 position: absolute;
+	 right: 0;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td.table-services {
+	 min-width: 300px;
+	 word-break: break-all;
+	 white-space: normal;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td.service-rate {
+	 width: 20%;
+}
+ .user-rates__card .card__body .rates-container .table-rate__item tbody tr td.table-rate {
+	 width: 20%;
+}
+ .user-rates__card .card__footer {
+	 padding: 16px;
+	 border-top: 1px solid #e5e5e5;
+}
+ .user-rates__card .card__footer-primary {
+	 margin-right: 10px;
+}
+ .user-rates__search__icon {
+	 display: block;
+	 margin-bottom: 0;
+}
+ .user-rates__search__icon:before {
+	 position: absolute;
+	 left: 8px;
+	 top: 7px;
+	 color: #999;
+	 z-index: 3;
+	 content: '\F002';
+	 display: inline-block;
+	 font-weight: 900;
+	 font-size: inherit;
+	 font-family: 'Font Awesome\ 5 Pro';
+	 text-rendering: auto;
+	 -webkit-font-smoothing: antialiased;
+	 -moz-osx-font-smoothing: grayscale;
+}
+ .user-rates__table {
+	 border: none;
+}
+ .user-rates__table thead tr th:first-child {
+	 width: 4%;
+}
+ .user-rates__table thead tr th.service {
+	 min-width: 300px;
+}
+ .user-rates__table thead tr th.rate {
+	 width: 20%;
+}
+ .user-rates__table thead tr th:last-child {
+	 width: 20%;
+}
+ .user-rates__table .table__mass-act {
+	 top: 0px;
+	 left: 0;
+	 height: 45px !important;
+}
+ .user-rates__table .table__mass-act .mass-act__list {
+	 margin-left: 7px;
+	 margin-top: 10px !important;
+}
+ .user-rates__table thead tr th {
+	 border-bottom: 1px solid #ddd !important;
+}
+ .user-rates__table thead tr th:first-child {
+	 padding-left: 12px;
+}
+ .user-rates__table-category {
+	 font-size: 14px;
+	 font-weight: 700;
+	 padding-top: 12px !important;
+	 padding-bottom: 12px !important;
+}
+ .user-rates__custom-prices {
+	 display: flex;
+	 align-items: center;
+}
+ .user-rates__custom-prices .form-group {
+	 margin-bottom: 0;
+	 margin-left: 23px;
+	 flex-grow: 1;
+}
+ .user-rates__custom-prices .form-group .form-control {
+	 min-width: 65px;
+	 padding-left: 8px;
+	 padding-right: 4px;
+}
+ .user-rates__custom-prices .form-group .dropdown .dropdown-toggle, .user-rates__custom-prices .form-group .dropup .dropdown-toggle {
+	 min-height: 34px;
+	 min-width: 50px;
+	 padding: 4px 8px;
+}
+ .user-rates__custom-prices .form-group .dropdown .dropdown-toggle .caret, .user-rates__custom-prices .form-group .dropup .dropdown-toggle .caret {
+	 margin-left: 4px;
+}
+ .user-rates__custom-prices .form-group .dropdown .dropdown-menu, .user-rates__custom-prices .form-group .dropup .dropdown-menu {
+	 min-width: auto;
+}
+ .edit-rate .dropdown .dropdown-toggle {
+	 min-height: 34px;
+}
+ .edit-rate .dropdown .dropdown-menu {
+	 min-width: auto;
+}
+ #user-rates__search-input {
+	 padding-left: 25px;
+}
+ @media screen and (max-width: 767px) {
+	 .user-rates .table-responsive {
+		 border: none !important;
+	}
+	 .card__header .dropdown-multi {
+		 margin-bottom: 12px;
+	}
+}
+ @media screen and (max-width: 768px) {
+	 .card__header .dropdown-multi {
+		 margin-bottom: 12px;
+	}
+}
+ 

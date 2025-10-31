@@ -1,0 +1,185 @@
+div#kt_app_content_container {
+    padding: 0 !important;
+}
+.card .card-body{
+    padding: 0;
+}
+div#kt_table_services_filter {
+    display: none;
+}
+.btn-sky {
+    border: 1px solid #cfcfcfab !important;
+}
+a.btn.btn-sm.btn-sky:hover {
+    background: #bebebe59;
+}
+.btn-border-outline {
+    background-color: #fff !important;
+    color: #404040 !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    padding: 2px 5px !important;
+    text-transform: capitalize !important;
+    box-shadow: none !important;
+    border: 1px solid #cfcfcf !important;
+}
+.btn.btn-secondary:hover:not(.btn-active) {
+    background-color: #b5b5c31a !important;
+}
+tr.group {
+    background: #cfcfcf6b !important;
+}
+td .text-gray-500 p {
+    margin-bottom: 0px;
+}
+table.dataTable tbody tr.group td {
+    padding: 9px 5px !important;
+}
+table.dataTable tbody tr.odd td, table.dataTable tbody tr.even td {
+    padding-bottom: 10px !important;
+    padding-top: 10px !important;
+}
+.table tr td:last-child {
+    position: relative;
+    overflow: visible; 
+}
+.menu-sub-dropdown {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    z-index: 1000;
+    display: none;
+}
+.menu-sub-dropdown.show {
+    display: block;
+}
+.menu.menu-sub.menu-sub-dropdown .menu-item {
+    padding: 0 !important;
+}
+.form-control-sm {
+    max-width: 250px;
+    float: right;
+}
+.pagination_display {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0px;
+}
+.dataTables_length, .dataTables_paginate {
+    float: left;
+    margin-right: 10px;
+}
+div.dataTables_length label {
+    display: flex;
+    align-items: center;
+}
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+}
+select[name="kt_table_services_length"]{
+    padding-top: 5px;
+    padding-bottom: 2px;
+    padding-left: 0.75rem;
+    font-size: 0.95rem;
+    border-radius: 0.425rem;
+    border: 1px solid #e1e3ea;
+    background: transparent;
+}
+a.paginate_button {
+    color: #aeaeae !important;
+    font-weight: 600;
+    font-size: 1.075rem;
+}
+span a.current{
+    font-weight: 500;
+    font-size: 1.075rem;
+    background-color: #e6e6e6;
+    border-color: #ddd;
+    padding: 6px 14px;
+    margin: 0px 15px;
+    border-radius: 6px;
+}
+[data-bs-theme=dark] .btn-border-outline{
+    background: #000 !important;
+    color: #fff !important;
+    border-color: #323248 !important;
+}
+[data-bs-theme=dark] .btn-sky:hover{
+    color: #dfe0e1 !important;
+    background-color: #222327 !important;
+    border-color: #2e3036 !important;
+}
+[data-bs-theme=dark] .select2-container--bootstrap5 .select2-dropdown .select2-results__option {
+    background: #1e1e2d;
+}
+.select2-container--bootstrap5 .select2-dropdown .select2-results__option {
+    background: #fff;
+}
+table.dataTable.table-striped > tbody > tr > td > .text-gray-500 p {
+    margin-bottom: 0px;
+}
+table.dataTable.table-striped > tbody > tr > td {
+    padding-bottom: 0px;
+}
+[data-bs-theme=dark] body, [data-bs-theme=dark] .app-default {
+    background: #1e1e2d !important;
+}
+[data-bs-theme=dark] .btn-sky{
+    border-color: #383838 !important;
+    background: #141418 !important;
+}
+.table:not(.table-bordered).table-row-gray-400 tr{
+    background: transparent;
+}
+.btn.btn-secondary:hover:not(.btn-active) {
+    background-color: #b5b5c31a !important;
+}
+.settings__active-icons-circle{
+    border: none;
+    margin-left: 5px;
+}
+.table > thead > tr > th.checkAll-th {
+    position: relative;
+}
+.action-block, .show-action-menu .checkAll-holder {
+    background: transparent;
+}
+ul.action-list {
+    position: absolute !important;
+    left: 100%;
+    margin-top: 0;
+    z-index: 9999;
+}
+ul.action-list {
+    background: #ffffff;
+}
+[data-bs-theme=dark] ul.action-list {
+    background: #1e1e2d;
+}
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-start;
+}
+@media (max-width: 580px) {
+    .card .card-header{
+        justify-content: space-around;
+    }
+    .card .card-header .card-title{
+        margin: 0;
+        margin-bottom: 15px;
+        justify-content: space-around;
+    }
+    div#kt_table_users_filter_top {
+        display: flex;
+        justify-content: center;
+    }
+    .button-container a {
+        flex: 0 0 auto;
+        text-align: center;
+    }
+}

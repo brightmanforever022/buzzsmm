@@ -1,0 +1,291 @@
+.dark-mode .menu-item-no_result a {
+	 color: #cecece !important;
+	 background-color: #2e3036 !important;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .menu-item {
+	 color: #dfe0e1;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .menu-item .item-link {
+	 color: #dfe0e1;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .menu-item .item-link:hover {
+	 background-color: #2e3036 !important;
+	 color: #dfe0e1 !important;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .menu-item.selected .item-link {
+	 background-color: #2e3036 !important;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .dropdown-title:not(.disabled) {
+	 color: #dfe0e1;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .dropdown-title.disabled {
+	 color: #464951;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .dropdown-title.selected {
+	 background-color: #2e3036 !important;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .dropdown-title:hover:not(.disabled) {
+	 background-color: #2e3036 !important;
+	 color: #dfe0e1 !important;
+}
+ .dark-mode .dropdown-multi .dropdown-menu__filters .dropdown-footer {
+	 border-top-color: #3f4149;
+}
+ .dark-mode .dropdown-multi.open .dropdown-toggle {
+	 background-color: #222327 !important;
+	 color: #fff;
+}
+ .dark-mode .dropdown-multi.open .dropdown-toggle span {
+	 background-color: #222327 !important;
+	 color: #fff;
+}
+ .dark-mode .dropdown-multi.open .select-id {
+	 color: #dfe0e1;
+	 box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+	 border: 1px solid rgba(103, 107, 118, 0.5);
+	 background-color: #141418 !important;
+}
+ .dark-mode .dropdown-menu__inner .menu-item.disabled .item-link {
+	 color: #464951;
+}
+ .dark-mode .dropdown-menu__inner .menu-item.disabled .item-link:hover {
+	 background-color: transparent !important;
+}
+ .dark-mode .dropdown-menu__inner .menu-item.disabled .item-link:hover span {
+	 color: #464951 !important;
+	 background-color: transparent !important;
+}
+ .dark-mode .dropdown-menu__inner .menu-item.disabled .item-link span {
+	 color: #464951 !important;
+	 background-color: transparent !important;
+}
+ .dark-mode .dropdown-menu__inner .menu-item.disabled .item-link.active {
+	 cursor: not-allowed;
+	 color: #464951;
+	 background-color: transparent !important;
+}
+ .dark-mode .dropdown-menu__inner .menu-item.disabled .item-link.active:hover {
+	 color: #464951;
+	 background-color: transparent !important;
+}
+ .dark-mode .dropdown-menu__inner .menu-item.disabled .item-link.active:hover span {
+	 color: #464951 !important;
+	 background-color: transparent !important;
+}
+ .dark-mode .dropdown-menu__inner .menu-item.disabled .item-link.active .select-id {
+	 border: 1px solid #ddd;
+}
+ 
+
+.caret-filter {
+	 position: absolute;
+	 top: 50%;
+	 right: 10px;
+	 margin-top: -2px;
+}
+ .menu-item-no_result a {
+	 padding: 8px 20px 3px 8px !important;
+	 background: #f5f5f5;
+	 text-overflow: ellipsis;
+	 white-space: nowrap;
+	 overflow: hidden;
+	 cursor: default;
+	 display: block;
+	 clear: both;
+	 font-weight: 400;
+	 line-height: 1.42857;
+	 color: #333;
+	 min-height: 34px;
+}
+ .menu-item-no_result a:hover {
+	 text-decoration: none;
+}
+ .dropdown-title {
+	 display: flex;
+	 align-items: center;
+	 padding: 4px 12px;
+	 font-weight: 700;
+	 line-height: 1.42857143;
+	 color: #333;
+	 cursor: pointer;
+}
+ .dropdown-title .title-check {
+	 margin-right: 8px;
+	 margin-top: 2px;
+	 cursor: pointer;
+}
+ .dropdown-title:hover {
+	 text-decoration: none;
+	 color: #262626;
+	 background-color: #f5f5f5;
+}
+ .dropdown-title-select a {
+	 background-color: #e6e6e6;
+	 padding: 3px 20px !important;
+	 cursor: not-allowed;
+	 color: #333;
+}
+ .dropdown-title-select a:hover {
+	 background-color: #e6e6e6 !important;
+}
+ .dropdown-title-select.not-empty a {
+	 color: #777 !important;
+	 background-color: transparent;
+}
+ .dropdown-title-select.not-empty a:hover {
+	 background-color: transparent !important;
+}
+ .dropdown-title.disabled {
+	 color: #c1c1c1;
+	 cursor: not-allowed;
+}
+ .dropdown-title.disabled:hover {
+	 color: #c1c1c1;
+	 background-color: transparent;
+}
+ .dropdown-multi .custom-button {
+	 width: auto;
+	 text-align: left;
+}
+ .dropdown-multi .dropdown-menu__filters {
+	 max-width: 500px;
+	 min-width: 280px;
+	 margin-top: 8px !important;
+	 border-radius: 4px !important;
+}
+ .dropdown-multi .dropdown-menu__filters .modal-loader-small {
+	 border-radius: 0px;
+}
+ .dropdown-multi .dropdown-menu__filters .dropdown-footer {
+	 padding: 16px 16px 11px 16px;
+	 border-top: 1px solid #e5e5e5;
+}
+ .dropdown-multi .dropdown-menu__filters .dropdown-footer .btn-primary {
+	 margin-right: 10px;
+}
+ .dropdown-multi .dropdown-menu__input {
+	 padding: 4px 8px;
+	 margin-bottom: 0;
+}
+ .dropdown-multi .dropdown-menu__inner {
+	 list-style: none;
+	 margin: 0;
+	 padding: 0;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item {
+	 position: relative;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item.disabled .item-check {
+	 cursor: not-allowed;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item.disabled .item-link {
+	 cursor: not-allowed;
+	 color: #c1c1c1;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item.disabled .item-link:hover {
+	 text-decoration: none;
+	 color: #c1c1c1;
+	 background-color: transparent;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item.disabled .item-link.active {
+	 cursor: not-allowed;
+	 color: #c1c1c1;
+	 background-color: transparent !important;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item.disabled .item-link.active:hover {
+	 color: #c1c1c1;
+	 background-color: transparent !important;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item.disabled .item-link.active .select-id {
+	 border: 1px solid #ddd;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item .item-link {
+	 padding: 4px 12px;
+	 font-weight: normal;
+	 line-height: 1.42857;
+	 color: #333;
+	 width: 100%;
+	 min-height: 100%;
+	 display: flex;
+	 align-items: center;
+	 word-break: break-all;
+	 white-space: normal;
+	 height: auto;
+	 cursor: pointer;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item .item-link:hover {
+	 text-decoration: none;
+	 color: #262626;
+	 background-color: #f5f5f5;
+}
+ .dropdown-multi .dropdown-menu__inner .menu-item .item-link .item-check {
+	 align-self: flex-start;
+	 margin-right: 9px;
+	 margin-top: 2px;
+	 cursor: pointer;
+}
+ .dropdown-multi .dropdown-menu__inner .selected {
+	 background-color: #f5f5f5;
+}
+ .dropdown-multi .dropdown-menu__inner .select-id {
+	 border: 1px solid #ddd;
+	 background: 0 0;
+	 min-width: 30px;
+	 display: inline-block;
+	 padding: 0.2em 0.6em 0.3em;
+	 font-size: 75%;
+	 font-weight: 700;
+	 line-height: 1;
+	 text-align: center;
+	 white-space: nowrap;
+	 vertical-align: 1px;
+	 border-radius: 0.25em;
+	 margin-right: 4px;
+}
+ .dropdown-multi .dropdown-menu__inner .item-data {
+	 margin-right: 8px;
+	 align-self: baseline;
+}
+ .dropdown-multi .dropdown-menu__inner .selected-price {
+	 white-space: nowrap;
+	 align-self: flex-start;
+	 margin-left: auto;
+}
+ .dropdown-multi .dropdown-menu__btn-group {
+	 width: 100%;
+	 padding: 0 8px 4px;
+}
+ .dropdown-multi .dropdown-menu__btn-group .btn {
+	 width: 50%;
+}
+ .open > .dropdown-toggle.btn-default.custom-button {
+	 color: #333;
+	 background-color: #d4d4d4;
+	 border-color: #8c8c8c;
+}
+ .dropdown-menu__filters.dropdown-menu > .dropdown-menu__inner > li > .item-link {
+	 height: auto;
+	 min-height: 100%;
+}
+ .dropdown-menu > .dropdown-menu__inner > li > .item-link:hover {
+	 text-decoration: none;
+	 color: #262626;
+	 background-color: #f5f5f5;
+}
+ .dropdown-menu > .dropdown-menu__inner > li > .item-link.active, .dropdown-menu > .dropdown-menu__inner > li > .item-link.active:hover, .dropdown-menu > .dropdown-menu__inner > li > .item-link.active:focus {
+	 color: #333;
+	 text-decoration: none;
+	 outline: 0;
+	 background-color: #e6e6e6 !important;
+}
+ .dropdown-menu > .dropdown-menu__inner > li > .item-link.active .select-id {
+	 border: 1px solid #969696;
+}
+ .dropdown-menu > .dropdown-menu__inner > li > .item-link.active:focus, .dropdown-menu > .dropdown-menu__inner > li > .item-link.active:hover {
+	 color: #333;
+	 background-color: #f5f5f5;
+}
+ .dropdown-menu > .dropdown-menu__inner > li > .item-link:focus {
+	 text-decoration: none;
+}
+ 

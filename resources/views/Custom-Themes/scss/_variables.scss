@@ -1,0 +1,22 @@
+// _variables.scss
+
+// Default Theme Variables
+$primary: #4f46e5;
+$secondary: #64748b;
+$background: #ffffff;
+$text-color: #111827;
+$card-bg: #f9fafb;
+$radius: 0.5rem;
+$font-family: 'Inter', sans-serif;
+$heading-font: 'Poppins', sans-serif;
+
+// Dark Mode
+$dark-background: #0f172a;
+$dark-text: #f8fafc;
+$dark-card-bg: #1e293b;
+
+// Mixin for dark mode
+@mixin dark-mode {
+  background: $dark-background;
+  color: $dark-text;
+}

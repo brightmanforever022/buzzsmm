@@ -1,0 +1,161 @@
+<style>
+.modal-footer {
+    padding: 0.75rem 1rem !important;
+}
+
+.modal-header {
+    padding: 1.3rem 1rem !important;
+}
+
+/* Base inputs + selects */
+.form-control,
+.form-select,
+.form-control.text-gray-800,
+.form-control.form-control-solid,
+.form-select.form-select-solid {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0.75rem !important;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    background-color: var(--bs-body-bg) !important;   
+    color: var(--bs-body-color) !important;           
+    border: 1px solid var(--bs-border-color) !important; 
+    transition: all 0.25s ease-in-out;
+}
+
+/* ✅ Light mode override */
+[data-bs-theme="light"] .form-control,
+[data-bs-theme="light"] .form-select,
+[data-bs-theme="light"] .form-control.text-gray-800,
+[data-bs-theme="light"] .form-control.form-control-solid,
+[data-bs-theme="light"] .form-select.form-select-solid {
+    border-color: #ccc !important;
+}
+
+/* Options inside selects also adapt */
+.form-select option {
+    background-color: var(--bs-body-bg) !important;
+    color: var(--bs-body-color) !important;
+}
+
+/* Focus state */
+.form-control:focus,
+.form-select:focus,
+.form-control.form-control-solid:focus,
+.form-select.form-select-solid:focus {
+    border-color: #03a0e0 !important;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.15) !important;
+    outline: none;
+}
+
+/* Summernote editor wrapper */
+.note-editor.note-frame {
+    background-color: var(--bs-body-bg) !important;
+    border: 1px solid var(--bs-border-color) !important;
+    color: var(--bs-body-color) !important;
+}
+
+/* ✅ Light mode override */
+[data-bs-theme="light"] .note-editor.note-frame {
+    border-color: #ccc !important;
+}
+
+/* Toolbar */
+.note-editor .note-toolbar {
+    background-color: var(--bs-body-bg) !important;
+    border-bottom: 1px solid var(--bs-border-color) !important;
+}
+
+/* ✅ Light mode override */
+[data-bs-theme="light"] .note-editor .note-toolbar {
+    border-bottom: 1px solid #ccc !important;
+}
+
+/* Editable area */
+.note-editor .note-editing-area .note-editable {
+    background-color: var(--bs-body-bg) !important;
+    color: var(--bs-body-color) !important;
+}
+
+/* Placeholder */
+.note-editor .note-placeholder {
+    color: var(--bs-gray-500, #999) !important;
+}
+</style>
+
+
+
+<div class="form-group">
+    <label class="form-group__service-name">Method name</label>
+    <input type="text" class="form-control text-gray-700" name="name" readonly value="{{ $payment_method->method_get }}">
+</div>
+
+<div class="service-mode__block">
+    <div class="form-group">
+        <label class="form-group__service-name">Visibility</label>
+        <select class="form-control text-gray-700" name="method_type">
+            <option value="2" @if ($payment_method->method_type == 2) selected @endif>Active</option>
+            <option value="1" @if ($payment_method->method_type == 1) selected @endif>Inactive</option>
+        </select>
+    </div>
+</div>
+
+<div class="form-group">
+    <label class="form-group__service-name">Visible name</label>
+    <input type="text" class="form-control text-gray-700" name="visible_name" value="{{ $method_extras['visible_name'] ?? '' }}">
+</div>
+
+<div class="form-group">
+    <label class="form-group__service-name">Minimum Payment</label>
+    <input type="text" class="form-control text-gray-700" name="min" value="{{ $method_extras['min'] ?? '' }}">
+</div>
+
+<div class="form-group">
+    <label class="form-group__service-name">Maximum Payment</label>
+    <input type="text" class="form-control text-gray-700" name="max" value="{{ $method_extras['max'] ?? '' }}">
+</div>
+<hr>
+
+<p class="card-description">
+    <ul>
+        <li>Open the Paytm business app and <code> download QR</code></li>
+        <li>Go to → <strong>Business Details -> Manage Profile</strong>.</li>
+         <li>copy <strong>Merchant ID</strong> and past it to the form below.</li>
+         
+        <li>upload QR in your panel → <strong>Appearance -> Files</strong>.</li>
+                    <li>Paste the QR code URL in the form below.</li>
+    </ul>
+</p>
+
+<hr>
+
+<div class="form-group">
+    <label class="form-group__service-name">Merchant MID</label>
+    <input type="text" class="form-control text-gray-700" name="merchant_mid" value="{{ $method_extras['merchant_mid'] ?? '' }}">
+</div>
+
+<div class="form-group mb-4">
+    <label class="form-group__service-name">QR code URL</label>
+    <input type="text" class="form-control text-gray-700" name="qr_code_url" id="qr_code_url"
+           value="{{ $method_extras['qr_code_url'] ?? '' }}">
+    <small class="text-muted">Paste the PayTM QR Code image link here.</small>
+</div>
+
+<div class="form-group">
+    <label class="form-group__service-name">Merchant Website</label>
+    <input type="text" class="form-control text-gray-700" name="merchant_website" value="{{ $method_extras['merchant_website'] ?? '' }}">
+</div>
+
+<div class="form-group">
+    <label class="form-group__service-name">Extra Fee, %</label>
+    <input type="text" class="form-control text-gray-700" name="fee" value="{{ $method_extras['fee'] ?? '' }}">
+</div>
+
+<div class="form-group mb-4">
+    <label class="form-group__service-name">Instruction</label>
+<textarea id="summernote" class="form-control form-control-solid" name="notice">
+    {{ $method_extras['notice'] ?? '' }}
+</textarea>
+</div>

@@ -1,0 +1,13 @@
+
+@import 'variables';
+@import 'components';
+
+body.dark {
+  @include dark-mode;
+  .theme-card {
+    background: $dark-card-bg;
+  }
+  .theme-btn {
+    background-color: lighten($primary, 5%);
+  }
+}

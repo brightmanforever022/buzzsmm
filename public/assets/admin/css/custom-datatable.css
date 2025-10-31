@@ -1,0 +1,148 @@
+
+ #kt_table_users th:first-child, #kt_table_users td:first-child{
+        padding-left: 0.75rem !important;
+    }
+    #kt_table_users th, #kt_table_users td{
+        padding-top: 0.75rem !important;
+        padding-bottom: 0.75rem !important;
+    }
+    #kt_table_users .btn:not(.btn-outline):not(.btn-dashed):not(.border-hover):not(.border-active):not(.btn-flush):not(.btn-icon){
+        border: 1px solid !important;
+        background: #fff !important;
+        border-color: #ccc !important;
+        color: #333 !important;
+        text-transform: capitalize !important;
+        padding: 1px 5px !important;
+        font-size: 12px !important;
+        opacity: .65;
+        font-weight: 500 !important;
+    }
+    div#kt_table_users_wrapper .row:first-child .col-sm-12:nth-child(2){
+        display: none;
+    }
+    table#kt_table_users {
+        border: 1px solid #cfcfcf;
+        border-radius: 2px;
+    }
+    div#kt_table_users_filter_top {
+        margin-left: 5px;
+        max-width: 300px;
+        float: right;
+    }
+    div#kt_table_users_filter_top label {
+        font-size: 10px;
+    }
+    div#kt_table_users_filter_top .form-control-sm{
+        min-height: calc(1.5em + 0.1rem + 2px);
+        font-weight: 100;
+    }
+    div.dataTables_wrapper div.dataTables_length {
+        position: absolute;
+        bottom: 0%;
+        left: 0%;
+    }
+    div#kt_table_users_info {
+        position: absolute;
+        left: 43%;
+        margin-top: 10px;
+    }
+    #kt_table_users .menu.menu-sub.menu-sub-dropdown{
+        padding: 0px !important;
+        left: 90%;
+    }
+    .w-130px{
+        width: 150px !important;
+    }
+    a.btn.btn-sm.btn-sky {
+        background: #fff;
+        color: #000;
+        border: 1px solid #cfcfcf !important;
+        margin-right: 5px;
+    }
+    div#kt_table_users_length{
+        font-size: 12px;
+    }
+    div#kt_table_users_length select.form-select.form-select-sm{
+        padding: 3px 20px 2px 5px;
+        font-size: 12px;
+    }
+    a.page-link {
+        height: 22px !important;
+        font-size: 13px !important;
+        color: #000 !important;
+        font-weight: 400 !important;
+    }
+    .opacity_1 {
+        opacity: 1 !important;
+    }
+    body#kt_app_body {
+        background: #fff;
+    }
+    div#kt_table_users_wrapper {
+        margin-left: 30px;
+    }
+    @media (min-width: 992px) {
+        /*.table-responsive{*/
+        /*    display: none;*/
+        /*}*/
+    }
+    @media (min-width: 480px) and (max-width: 992px) {
+        .row.w-100.full-width .col-lg-6 {
+            width: 50%;
+            float: left;
+        }
+    }
+    @media (max-width: 992px) {
+        /*.table-responsive{*/
+        /*    display: block;*/
+        /*}*/
+        /*.display_in_descktop, .main_page {*/
+        /*    display: none;*/
+        /*}*/
+        div#kt_table_users_wrapper{
+            margin-left: 0;
+        }
+    }
+    @media (max-width: 766px) {
+        /*div#kt_table_users_info{*/
+        /*    display: none;*/
+        /*}*/
+        table#kt_table_users{
+            border: none;
+        }
+        table#kt_table_users thead {
+            border-top: 1px solid;
+        }
+    }
+    @media (max-width: 480px) {
+        #kt_table_users_filter_top {
+            margin-left: 3px !important;
+            max-width: 300px !important;
+            float: left !important;
+            margin-top: 10px !important;
+        }
+        div.dataTables_wrapper div.dataTables_paginate ul.pagination {
+            justify-content: end !important;
+        }
+        a.page-link {
+            font-size: 11px !important;
+        }
+    }
+    
+    .table-responsive {
+        overflow: visible !important; /* Remove horizontal scrolling restriction on the container */
+    }
+    
+    .card-body {
+        overflow: visible !important; /* Ensure no restrictions on the card body */
+    }
+    
+    body, html {
+        overflow-x: auto; /* Enable horizontal scrolling for the entire page */
+        white-space: nowrap; /* Prevent content wrapping for large tables */
+    }
+    table {
+        table-layout: auto;
+        width: max-content; /* Allow the table to grow naturally */
+        min-width: 100%; /* Ensure it starts with at least the viewport's width */
+    }

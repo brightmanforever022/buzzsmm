@@ -1,0 +1,107 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The skeleton application for the Laravel framework.",
+    "keywords": ["laravel", "framework"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "asciisd/kashier": "^1.0",
+        "bacon/bacon-qr-code": "^2.0",
+        "cashfree/cashfree-pg": "^5.0",
+        "cashfree/cashfree-pg-sdk-php": "^4.3",
+        "codebuglab/noon-payment-laravel": "^0.0.8",
+        "crypto-pay/binancepay": "^1.0",
+        "cryptomus/api-php-sdk": "^1.0",
+        "endroid/qr-code": "^5.0",
+        "frankyso/laravel-ipaymu": "^1.0",
+        "funnydevjsc/cryptomus-laravel-integrate": "^1.0",
+        "guzzlehttp/guzzle": "^7.9",
+        "instamojo/instamojo-php": "^1.0",
+        "ixudra/curl": "^6.22",
+        "kevupton/laravel-coinpayments": "^0.2.9",
+        "khanamiryan/qrcode-detector-decoder": "^2.0",
+        "laravel/framework": "^10.10",
+        "laravel/sanctum": "^3.3",
+        "laravel/socialite": "^5.17",
+        "laravel/tinker": "^2.8",
+        "laravel/ui": "^4.2",
+        "loveycom/cashfree": "^2.1",
+        "mollie/laravel-mollie": "^3.0",
+        "mollie/mollie-api-php": "^2.76",
+        "obydul/laraskrill": "^1.2",
+        "omise/omise-php": "dev-master",
+        "paypal/rest-api-sdk-php": "^1.6",
+        "paytm/paytm-pg": "^0.0.9",
+        "paytm/paytmchecksum": "^1.1",
+        "pragmarx/google2fa": "^8.0",
+        "pragmarx/google2fa-laravel": "^2.2",
+        "predis/predis": "^3.0",
+        "razorpay/razorpay": "^2.9",
+        "sdtech/coinpayments-laravel": "^1.0",
+        "shakurov/coinbase": "^0.8.0",
+        "simplesoftwareio/simple-qrcode": "^4.2",
+        "sonata-project/google-authenticator": "^2.3",
+        "square/connect": "^3.20200528",
+        "srmklive/paypal": "~3.0",
+        "stripe/stripe-php": "^17.3",
+        "sunaoka/laravel-ses-template-driver": "^4.2",
+        "swiftmailer/swiftmailer": "^6.0",
+        "vedatunlu/payment": "^1.4",
+        "weishaypt/laravel-enot-io": "^5.0",
+        "yajra/laravel-datatables": "^10.1",
+        "yoeunes/toastr": "^2.3"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.9.1",
+        "laravel/pint": "^1.0",
+        "laravel/sail": "^1.18",
+        "mockery/mockery": "^1.4.4",
+        "nunomaduro/collision": "^7.0",
+        "spatie/laravel-ignition": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/",
+            "paytm\\paytmchecksum\\": "paytmchecksum/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

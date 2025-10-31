@@ -1,0 +1,1149 @@
+{
+    "success": true,
+    "error_message": null,
+    "data": [
+        {
+            "label": "Available for USD",
+            "options": [
+                {
+                    "id": 501,
+                    "title": "Stripe Checkout"
+                },
+                {
+                    "id": 533,
+                    "title": "PayOp new"
+                },
+                {
+                    "id": 551,
+                    "title": "Enot (old)"
+                },
+                {
+                    "id": 560,
+                    "title": "Cardcom"
+                },
+                {
+                    "id": 878,
+                    "title": "Free-kassa"
+                },
+                {
+                    "id": 883,
+                    "title": "Cloudpayments"
+                },
+                {
+                    "id": 894,
+                    "title": "Youcanpay"
+                },
+                {
+                    "id": 909,
+                    "title": "Mastercard by areeba V2"
+                },
+                {
+                    "id": 1145,
+                    "title": "AnyPay"
+                },
+                {
+                    "id": 1148,
+                    "title": "Mastercard by areeba V3"
+                },
+                {
+                    "id": 1153,
+                    "title": "BigPay"
+                },
+                {
+                    "id": 2664,
+                    "title": "Aaio"
+                },
+                {
+                    "id": 2654,
+                    "title": "Nowpayments"
+                },
+                {
+                    "id": 2660,
+                    "title": "Tap"
+                },
+                {
+                    "id": 2678,
+                    "title": "Dlocalgo"
+                },
+                {
+                    "id": 1,
+                    "title": "PayPal Express Checkout"
+                },
+                {
+                    "id": 2651,
+                    "title": "Perfect Money USD"
+                },
+                {
+                    "id": 246,
+                    "title": "CCAvenue"
+                },
+                {
+                    "id": 250,
+                    "title": "Checkout.com (Old)"
+                },
+                {
+                    "id": 468,
+                    "title": "CashU"
+                },
+                {
+                    "id": 478,
+                    "title": "Cashmaal"
+                },
+                {
+                    "id": 895,
+                    "title": "MyFatoorah"
+                },
+                {
+                    "id": 497,
+                    "title": "Aamar Pay"
+                },
+                {
+                    "id": 542,
+                    "title": "Squareup Hosted Checkout"
+                },
+                {
+                    "id": 563,
+                    "title": "Cardinity"
+                },
+                {
+                    "id": 593,
+                    "title": "Weepay"
+                },
+                {
+                    "id": 595,
+                    "title": "Adyen"
+                },
+                {
+                    "id": 596,
+                    "title": "Lexpay"
+                },
+                {
+                    "id": 602,
+                    "title": "Velespay"
+                },
+                {
+                    "id": 604,
+                    "title": "Hyperpay"
+                },
+                {
+                    "id": 606,
+                    "title": "Payexpresse"
+                },
+                {
+                    "id": 607,
+                    "title": "Fondy"
+                },
+                {
+                    "id": 609,
+                    "title": "Shipy"
+                },
+                {
+                    "id": 610,
+                    "title": "Paydo"
+                },
+                {
+                    "id": 618,
+                    "title": "Wonderland Pay"
+                },
+                {
+                    "id": 625,
+                    "title": "Hyperpay (Mada)"
+                },
+                {
+                    "id": 636,
+                    "title": "Roskassa"
+                },
+                {
+                    "id": 644,
+                    "title": "Paydash"
+                },
+                {
+                    "id": 1134,
+                    "title": "Flutterwave"
+                },
+                {
+                    "id": 653,
+                    "title": "ShipyMobile"
+                },
+                {
+                    "id": 837,
+                    "title": "Payrexx"
+                },
+                {
+                    "id": 872,
+                    "title": "Kashier"
+                },
+                {
+                    "id": 877,
+                    "title": "Airtm"
+                },
+                {
+                    "id": 910,
+                    "title": "Airtm"
+                },
+                {
+                    "id": 885,
+                    "title": "Primepayments"
+                },
+                {
+                    "id": 906,
+                    "title": "Paytabs"
+                },
+                {
+                    "id": 1108,
+                    "title": "Binance Pay"
+                },
+                {
+                    "id": 1136,
+                    "title": "Checkout.com"
+                },
+                {
+                    "id": 1147,
+                    "title": "Quilop"
+                },
+                {
+                    "id": 1535,
+                    "title": "Poof"
+                },
+                {
+                    "id": 2080,
+                    "title": "Revolut"
+                },
+                {
+                    "id": 2658,
+                    "title": "Checkout.com (without 3Ds)"
+                },
+                {
+                    "id": 2676,
+                    "title": "TrustPay"
+                },
+                {
+                    "id": 2679,
+                    "title": "Zen"
+                },
+                {
+                    "id": 1152,
+                    "title": "Avanza Premier"
+                },
+                {
+                    "id": 615,
+                    "title": "PayHesap"
+                },
+                {
+                    "id": 886,
+                    "title": "Cardlink"
+                },
+                {
+                    "id": 855,
+                    "title": "Whish.Money"
+                },
+                {
+                    "id": 23,
+                    "title": "PayPal Invoice"
+                },
+                {
+                    "id": 6,
+                    "title": "Perfect Money USD"
+                },
+                {
+                    "id": 5,
+                    "title": "WebMoney WMZ"
+                },
+                {
+                    "id": 154,
+                    "title": "Paytr"
+                },
+                {
+                    "id": 7,
+                    "title": "ZarinPal"
+                },
+                {
+                    "id": 557,
+                    "title": "ZarinPal new"
+                },
+                {
+                    "id": 9,
+                    "title": "Payeer"
+                },
+                {
+                    "id": 10,
+                    "title": "Mycelium Gear"
+                },
+                {
+                    "id": 860,
+                    "title": "Payeer"
+                },
+                {
+                    "id": 11,
+                    "title": "CoinPayments"
+                },
+                {
+                    "id": 486,
+                    "title": "Unitpay"
+                },
+                {
+                    "id": 2657,
+                    "title": "Vallet"
+                },
+                {
+                    "id": 2668,
+                    "title": "Easypaydirect"
+                },
+                {
+                    "id": 19,
+                    "title": "Authorize"
+                },
+                {
+                    "id": 20,
+                    "title": "Coinbase Commerce"
+                },
+                {
+                    "id": 21,
+                    "title": "Tap (old)"
+                },
+                {
+                    "id": 22,
+                    "title": "Mastercard by areeba"
+                },
+                {
+                    "id": 24,
+                    "title": "NganLuong"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from INR",
+            "options": [
+                {
+                    "id": 245,
+                    "title": "Paytm Checkout"
+                },
+                {
+                    "id": 554,
+                    "title": "Stripe Checkout"
+                },
+                {
+                    "id": 559,
+                    "title": "PayKun"
+                },
+                {
+                    "id": 633,
+                    "title": "Open Money"
+                },
+                {
+                    "id": 1150,
+                    "title": "UPIGateway"
+                },
+                {
+                    "id": 471,
+                    "title": "Razorpay"
+                },
+                {
+                    "id": 581,
+                    "title": "Cashfree"
+                },
+                {
+                    "id": 79,
+                    "title": "PayU"
+                },
+                {
+                    "id": 80,
+                    "title": "Instamojo"
+                },
+                {
+                    "id": 556,
+                    "title": "Razorpay with Webhook"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from KWD",
+            "options": [
+                {
+                    "id": 491,
+                    "title": "MyFatoorah"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from EUR",
+            "options": [
+                {
+                    "id": 531,
+                    "title": "PayOp new"
+                },
+                {
+                    "id": 2673,
+                    "title": "Binance Pay"
+                },
+                {
+                    "id": 564,
+                    "title": "Cardinity"
+                },
+                {
+                    "id": 600,
+                    "title": "Fedapay"
+                },
+                {
+                    "id": 2628,
+                    "title": "Flutterwave"
+                },
+                {
+                    "id": 2687,
+                    "title": "TrustPay EUR"
+                },
+                {
+                    "id": 623,
+                    "title": "Payzela"
+                },
+                {
+                    "id": 148,
+                    "title": "WebMoney WME"
+                },
+                {
+                    "id": 147,
+                    "title": "Perfect Money EUR"
+                },
+                {
+                    "id": 1106,
+                    "title": "Paytr"
+                },
+                {
+                    "id": 62,
+                    "title": "Mollie"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from EGP",
+            "options": [
+                {
+                    "id": 876,
+                    "title": "Paysky"
+                },
+                {
+                    "id": 2079,
+                    "title": "Fawaterak"
+                },
+                {
+                    "id": 888,
+                    "title": "MyFatoorah"
+                },
+                {
+                    "id": 2627,
+                    "title": "Flutterwave"
+                },
+                {
+                    "id": 887,
+                    "title": "Geidea"
+                },
+                {
+                    "id": 875,
+                    "title": "Kashier"
+                },
+                {
+                    "id": 879,
+                    "title": "OPay"
+                },
+                {
+                    "id": 2649,
+                    "title": "Paytabs"
+                },
+                {
+                    "id": 2670,
+                    "title": "Opay (bankcard only)"
+                },
+                {
+                    "id": 2691,
+                    "title": "MyFatoorah"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from PHP",
+            "options": [
+                {
+                    "id": 907,
+                    "title": "Xendit (Philippine Peso)"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from PKR",
+            "options": [
+                {
+                    "id": 1104,
+                    "title": "Easypaisa"
+                },
+                {
+                    "id": 1107,
+                    "title": "Jazzcash"
+                },
+                {
+                    "id": 2078,
+                    "title": "NayaPay"
+                },
+                {
+                    "id": 2677,
+                    "title": "JazzCash Business (IMAP)"
+                },
+                {
+                    "id": 570,
+                    "title": "Avanza Premier"
+                },
+                {
+                    "id": 835,
+                    "title": "Bucksmil"
+                },
+                {
+                    "id": 2692,
+                    "title": "Paypro"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from BDT",
+            "options": [
+                {
+                    "id": 1135,
+                    "title": "UddoktaPay"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from BRL",
+            "options": [
+                {
+                    "id": 1138,
+                    "title": "eXPay Brasil"
+                },
+                {
+                    "id": 918,
+                    "title": "Hyperpay (Mada)"
+                },
+                {
+                    "id": 638,
+                    "title": "Paghiper"
+                },
+                {
+                    "id": 70,
+                    "title": "MercadoPago"
+                },
+                {
+                    "id": 898,
+                    "title": "MercadoPago (only PIX)"
+                },
+                {
+                    "id": 2647,
+                    "title": "MercadoPago (QR code)"
+                },
+                {
+                    "id": 71,
+                    "title": "PagSeguro (old)"
+                },
+                {
+                    "id": 2693,
+                    "title": "PagSeguro"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from AED",
+            "options": [
+                {
+                    "id": 1140,
+                    "title": "Geidea EMV"
+                },
+                {
+                    "id": 2669,
+                    "title": "Paytabs AED (UAE merchants)"
+                },
+                {
+                    "id": 538,
+                    "title": "CCAvenue"
+                },
+                {
+                    "id": 2623,
+                    "title": "MyFatoorah"
+                },
+                {
+                    "id": 2675,
+                    "title": "Stripe Checkout"
+                },
+                {
+                    "id": 656,
+                    "title": "Noonpayments"
+                },
+                {
+                    "id": 534,
+                    "title": "Checkout.com (Old)"
+                },
+                {
+                    "id": 1137,
+                    "title": "Checkout.com"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from NGN",
+            "options": [
+                {
+                    "id": 1139,
+                    "title": "Korapay"
+                },
+                {
+                    "id": 2683,
+                    "title": "TransactPay"
+                },
+                {
+                    "id": 479,
+                    "title": "Paystack"
+                },
+                {
+                    "id": 645,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from SAR",
+            "options": [
+                {
+                    "id": 1144,
+                    "title": "ClickPay"
+                },
+                {
+                    "id": 614,
+                    "title": "Hyperpay"
+                },
+                {
+                    "id": 626,
+                    "title": "Hyperpay (Mada)"
+                },
+                {
+                    "id": 643,
+                    "title": "Noonpayments"
+                },
+                {
+                    "id": 650,
+                    "title": "Geidea"
+                },
+                {
+                    "id": 893,
+                    "title": "Payzaty"
+                },
+                {
+                    "id": 897,
+                    "title": "MyFatoorah"
+                },
+                {
+                    "id": 911,
+                    "title": "Paytabs"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from IDR",
+            "options": [
+                {
+                    "id": 1161,
+                    "title": "Tripay"
+                },
+                {
+                    "id": 2653,
+                    "title": "Duitku"
+                },
+                {
+                    "id": 597,
+                    "title": "Ipaymu"
+                },
+                {
+                    "id": 67,
+                    "title": "Midtrans"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from RUB",
+            "options": [
+                {
+                    "id": 1162,
+                    "title": "Lava"
+                },
+                {
+                    "id": 2666,
+                    "title": "Aaio"
+                },
+                {
+                    "id": 149,
+                    "title": "WebMoney WMR"
+                },
+                {
+                    "id": 617,
+                    "title": "YooKassa"
+                },
+                {
+                    "id": 642,
+                    "title": "Tinkoff"
+                },
+                {
+                    "id": 836,
+                    "title": "Cardlink"
+                },
+                {
+                    "id": 853,
+                    "title": "Tinkoff Russia"
+                },
+                {
+                    "id": 26,
+                    "title": "Yoomoney"
+                },
+                {
+                    "id": 27,
+                    "title": "Yoomoney.Cards"
+                },
+                {
+                    "id": 28,
+                    "title": "LiqPay"
+                },
+                {
+                    "id": 30,
+                    "title": "Yandex.Kassa"
+                },
+                {
+                    "id": 35,
+                    "title": "Unitpay"
+                },
+                {
+                    "id": 515,
+                    "title": "Qiwi"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from TRY",
+            "options": [
+                {
+                    "id": 1164,
+                    "title": "Papara"
+                },
+                {
+                    "id": 2081,
+                    "title": "Iyzico"
+                },
+                {
+                    "id": 537,
+                    "title": "GPay"
+                },
+                {
+                    "id": 539,
+                    "title": "Shoplemo"
+                },
+                {
+                    "id": 586,
+                    "title": "PayHesap"
+                },
+                {
+                    "id": 587,
+                    "title": "Payiyo"
+                },
+                {
+                    "id": 598,
+                    "title": "Shopinext"
+                },
+                {
+                    "id": 605,
+                    "title": "PayturkHavale"
+                },
+                {
+                    "id": 222,
+                    "title": "Shopier"
+                },
+                {
+                    "id": 45,
+                    "title": "Paywant"
+                },
+                {
+                    "id": 565,
+                    "title": "Paywant EFT"
+                },
+                {
+                    "id": 47,
+                    "title": "Paytr"
+                },
+                {
+                    "id": 48,
+                    "title": "Paytrhavale"
+                },
+                {
+                    "id": 2656,
+                    "title": "Vallet"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from JPY",
+            "options": [
+                {
+                    "id": 2641,
+                    "title": "PaySolutions"
+                },
+                {
+                    "id": 2682,
+                    "title": "Paypay"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from HKD",
+            "options": [
+                {
+                    "id": 2642,
+                    "title": "PaySolutions"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from KRW",
+            "options": [
+                {
+                    "id": 2643,
+                    "title": "Cookiepayments"
+                },
+                {
+                    "id": 2672,
+                    "title": "Tosspayments"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from UAH",
+            "options": [
+                {
+                    "id": 2665,
+                    "title": "Aaio"
+                },
+                {
+                    "id": 2648,
+                    "title": "LiqPay"
+                },
+                {
+                    "id": 493,
+                    "title": "Interkassa"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from THB",
+            "options": [
+                {
+                    "id": 2681,
+                    "title": "Chillpay"
+                },
+                {
+                    "id": 569,
+                    "title": "GB Prime Pay"
+                },
+                {
+                    "id": 1537,
+                    "title": "PaySolutions"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from ARS",
+            "options": [
+                {
+                    "id": 113,
+                    "title": "MercadoPago"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from PEN",
+            "options": [
+                {
+                    "id": 2680,
+                    "title": "MercadoPago"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from GHS",
+            "options": [
+                {
+                    "id": 1109,
+                    "title": "Coinbase Commerce"
+                },
+                {
+                    "id": 1110,
+                    "title": "Flutterwave"
+                },
+                {
+                    "id": 1105,
+                    "title": "Paystack"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from ZAR",
+            "options": [
+                {
+                    "id": 2684,
+                    "title": "Paystack"
+                },
+                {
+                    "id": 2636,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from KES",
+            "options": [
+                {
+                    "id": 2685,
+                    "title": "Paystack"
+                },
+                {
+                    "id": 2630,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from MYR",
+            "options": [
+                {
+                    "id": 499,
+                    "title": "ToyyibPay"
+                },
+                {
+                    "id": 93,
+                    "title": "Billplz"
+                },
+                {
+                    "id": 95,
+                    "title": "Senangpay"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from COP",
+            "options": [
+                {
+                    "id": 550,
+                    "title": "MercadoPago COP"
+                },
+                {
+                    "id": 2626,
+                    "title": "Flutterwave"
+                },
+                {
+                    "id": 549,
+                    "title": "MercadoPago"
+                },
+                {
+                    "id": 900,
+                    "title": "MercadoPago (only PIX)"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from CNY",
+            "options": [
+                {
+                    "id": 619,
+                    "title": "Alipay"
+                },
+                {
+                    "id": 591,
+                    "title": "Bufpay"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from XAF",
+            "options": [
+                {
+                    "id": 2622,
+                    "title": "Flutterwave"
+                },
+                {
+                    "id": 2689,
+                    "title": "Fapshi"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from XOF",
+            "options": [
+                {
+                    "id": 2624,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from CLP",
+            "options": [
+                {
+                    "id": 2625,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from GNF",
+            "options": [
+                {
+                    "id": 2629,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from MWK",
+            "options": [
+                {
+                    "id": 2631,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from MAD",
+            "options": [
+                {
+                    "id": 2632,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from RWF",
+            "options": [
+                {
+                    "id": 2633,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from SLL",
+            "options": [
+                {
+                    "id": 2634,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from STD",
+            "options": [
+                {
+                    "id": 2635,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from TZS",
+            "options": [
+                {
+                    "id": 2637,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from UGX",
+            "options": [
+                {
+                    "id": 2638,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from ZMW",
+            "options": [
+                {
+                    "id": 2639,
+                    "title": "Flutterwave"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from VND",
+            "options": [
+                {
+                    "id": 2644,
+                    "title": "Casso"
+                },
+                {
+                    "id": 146,
+                    "title": "NganLuong"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from TWD",
+            "options": [
+                {
+                    "id": 2645,
+                    "title": "NewebPay"
+                },
+                {
+                    "id": 224,
+                    "title": "ecPay"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from NPR",
+            "options": [
+                {
+                    "id": 2650,
+                    "title": "Esewa"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from UZS",
+            "options": [
+                {
+                    "id": 2671,
+                    "title": "PaymeUZ"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from PLN",
+            "options": [
+                {
+                    "id": 88,
+                    "title": "Przelewy24"
+                }
+            ]
+        },
+        {
+            "label": "Conversion from AZN",
+            "options": [
+                {
+                    "id": 2667,
+                    "title": "Portmanat"
+                }
+            ]
+        },
+        {
+            "label": "Other",
+            "options": [
+                {
+                    "id": 691,
+                    "title": "Manual #2"
+                }
+            ]
+        }
+    ]
+}
